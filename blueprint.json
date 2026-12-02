@@ -1,0 +1,23 @@
+{
+  "name": "saas-starter",
+  "version": "0.1.0",
+  "entry": "README.md",
+  "kind": "project",
+  "description": "Multi-tenant B2B SaaS foundation: auth, organizations, roles, invitations, subscription billing with webhooks, plans and limits, API keys, audit log",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "NestJS or Next.js",
+    "PostgreSQL",
+    "Stripe"
+  ],
+  "reference": "Patterns from nextjs/saas-starter, boxyhq/saas-starter-kit, ixartz/SaaS-Boilerplate, calcom/cal.com (no code copied)",
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
